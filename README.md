@@ -23,24 +23,33 @@ This project focuses on analyzing e-commerce sales data using SQL and SQLite. It
 - WHERE conditions
 - ORDER BY
 - GROUP BY
-- Aggregate Functions (SUM, COUNT)
+- Aggregate Functions (SUM, AVG, COUNT, MAX, MIN)
 - INNER JOIN
-- Date Functions
+- LEFT JOIN
+- Subqueries
+- Views
+- Indexes
+- Query Optimization
+- Average Revenue Per User (ARPU)
 
 ## Key Analysis
 
 - Total Revenue Analysis
-- Best-Selling Products
-- Top Customers by Spending
-- City-Wise Sales Analysis
-- Monthly Revenue Analysis
-- Customer Order Count
+- Average Order Value
+- Highest and Lowest Order Value
+- Customer Spending Analysis
+- City-Wise Customer Analysis
+- Product Price Analysis
+- Order Analysis
+- Average Revenue Per User (ARPU)
 
 ## Project Files
 
-- `ecommerce_analysis.sql` – SQL queries for e-commerce data analysis.
+- `ecommerce_dataset.sql` – Creates database tables and inserts sample data.
+- `ecommerce_analysis.sql` – Contains 22 SQL queries for data analysis.
 - `README.md` – Project documentation.
 
 ## Conclusion
 
-This project demonstrates how SQL can be used to analyze e-commerce data, calculate revenue, identify top-selling products, and understand customer purchasing behavior.
+This project demonstrates how SQL can be used to analyze e-commerce data, calculate revenue, identify customer spending patterns, and generate useful business insights.
+
